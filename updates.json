@@ -11,6 +11,16 @@
               "strict_min_version": "142.0"
             }
           }
+        },
+        {
+          "version": "1.3.0",
+          "update_link": "https://niknerf.github.io/chess-helper-ext/releases/chess-helper-1.3.0.xpi",
+          "update_hash": "sha256:66b0577e7358c59ba2c5f32b628bcb2792a93c907e5dce39c14d259d0950fd34",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
         }
       ]
     }
