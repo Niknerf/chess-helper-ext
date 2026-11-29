@@ -2,7 +2,7 @@
 
 Real-time **Stockfish 19 WASM** analysis overlay, evaluation bar, and customizable **Coach** learning mode for **Chess.com** and **Lichess.org**.
 
-## 1-Click Install (v1.3.0)
+## 1-Click Install (v1.3.1)
 
 Open the install page in **Zen Browser** or **Firefox**:
 
@@ -10,7 +10,7 @@ Open the install page in **Zen Browser** or **Firefox**:
 
 ### How it works
 1. Open **[https://niknerf.github.io/chess-helper-ext/](https://niknerf.github.io/chess-helper-ext/)** in Zen Browser or Firefox.
-2. Click **Install Chess Helper (v1.3.0)** → **Continue to Installation** → **Add**.
+2. Click **Install Chess Helper (v1.3.1)** → **Continue to Installation** → **Add**.
 3. Pin **Chess Helper** to your toolbar and toggle it **On** on Lichess or Chess.com.
 4. Future releases update automatically in the background via `updates.json`.
 
